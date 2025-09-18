@@ -1,1 +1,5 @@
-"Dangal Greetings!" 
+# Palisoc Project
+
+Welcome to my repository! 🎉  
+This is the updated README content edited using VS Code.  
+
