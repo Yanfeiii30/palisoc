@@ -1,1 +1,1 @@
-"# palisoc" 
+"## Palisoc Project - Updated README" 
